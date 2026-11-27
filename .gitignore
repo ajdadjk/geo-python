@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# PyCharm / IDE 配置（不入库）
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# 脚本生成的图和中间数据（每次可以重新跑出来，不入库）
+output/*
+!output/.gitkeep
+
+# 本地原始数据（可能很大或涉及版权，默认不入库）
+# 小的示例数据可以直接提交：把 data/* 改成具体文件名即可
+data/*
+!data/.gitkeep
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store

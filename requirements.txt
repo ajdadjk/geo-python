@@ -1,0 +1,8 @@
+# 运行这些脚本需要的库
+# 装法（在 conda 环境 geo 里）：pip install -r requirements.txt
+geopandas>=1.0
+shapely>=2.0
+pyproj>=3.6
+pyogrio>=0.9
+pandas>=2.0
+matplotlib>=3.7
